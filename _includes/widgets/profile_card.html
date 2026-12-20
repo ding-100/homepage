@@ -39,6 +39,10 @@
                         </div>
                         <div class="text-profile-bio mt-3" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
                             {{ site.data.profile.short_bio }}
+                            {% if site.data.profile.bio_image %}
+                            <img class="img-fluid rounded" src="{{ site.data.profile.bio_image | relative_url }}"
+                                 alt="{{ site.data.profile.bio_image_alt | escape }}" width="1672" height="941">
+                            {% endif %}
                         </div>
                         {% if site.data.profile.cv_link %}
                             <a target="_blank" href="{{ site.data.profile.cv_link | relative_url }}"><i class="fas fa-file-alt"></i> Curriculum Vitae</a> <br/>

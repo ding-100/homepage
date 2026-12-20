@@ -14,7 +14,13 @@ short_bio: >-
   <p>I'm Yecong Ding, an undergraduate student at Harbin Institute of Technology (ShenZhen).
   I expect to graduate in 2028.</p>
   <p>My research focuses on computer graphics, physical simulation, and machine learning.</p>
-  <p>I am a big fan of anime. My GOAT is <a href="https://bangumi.tv/subject/3774" title="轻音少女 第二季">けいおん！！</a></p>
+  <p>I am a big fan of anime and manga.</p>
+  <p>My anime GOAT is <a href="https://bangumi.tv/subject/3774" title="轻音少女 第二季">けいおん！！</a>,
+  and my manga GOAT is <a href="https://bangumi.tv/subject/272611">スキップとローファー</a>.
+  My favorite character is <a href="https://bangumi.tv/character/112103">いわくら みつみ</a>.</p>
+
+bio_image: /assets/images/photos/mitsumi.png
+bio_image_alt: "Mitsumi Iwakura hugging a cat at sunset"
 
 education:
   - name: Harbin Institute of Technology (ShenZhen)
