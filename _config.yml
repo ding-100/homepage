@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: "Yecong Ding"
-description: "Yecong Ding, undergraduate student at Harbin Institute of Technology, Class of 2028."
+description: "Yecong Ding, undergraduate student at Harbin Institute of Technology (ShenZhen), Class of 2028."
 url: "https://ding-100.github.io"
 baseurl: "/homepage"
 
@@ -40,5 +40,4 @@ timezone: Asia/Shanghai
 collections:
   - publications
   - news
-  - showcase
   - posts
