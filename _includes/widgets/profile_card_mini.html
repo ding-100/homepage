@@ -34,11 +34,14 @@
                     </div>
                 </div>
 
+                {% if site.data.profile.email or site.data.profile.gscholar or site.data.profile.github or site.data.profile.twitter or site.data.profile.linkedin or site.data.profile.orcid %}
                 <div class="row small">
                     <div class="col text-center">
+                        {% if site.data.profile.email %}
                         <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
                             {{ site.data.profile.email | replace: "@", "(at)" }}
                         </a>
+                        {% endif %}
                     </div>
                 </div>
 
@@ -56,7 +59,7 @@
                         {% endif %}
                         
                         {% if site.data.profile.github %}
-                        <a class="px-1 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
+                        <a class="px-1 no-break" aria-label="GitHub" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
                             <i class="fab fa-github"></i>
                         </a>
                         {% endif %}
@@ -80,6 +83,7 @@
                         {% endif %}
                     </div>
                 </div>
+                {% endif %}
             </div>
         </div>
     </div>

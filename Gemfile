@@ -31,3 +31,10 @@ gem "wdm", "~> 0.2" if Gem.win_platform?
 
 gem "webrick", "~> 1.7"
 gem "kramdown-parser-gfm"
+
+# Standard libraries used by Jekyll 3 on recent Ruby versions
+gem "base64"
+gem "csv"
+gem "bigdecimal"
+gem "logger"
+gem "cgi", "~> 0.5.0"
