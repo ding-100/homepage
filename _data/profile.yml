@@ -21,5 +21,6 @@ short_bio: >-
 
 education:
   - name: Harbin Institute of Technology (ShenZhen)
+    logo: /assets/images/badges/hitsz.png
     position: Undergraduate student in Computer Science
     date: 2024 – 2028
