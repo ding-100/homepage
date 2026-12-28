@@ -12,7 +12,8 @@ year: "2027"
 pub: ICLR 2027
 pub_post: " (accepted)"
 selected: true
-cover: /assets/images/publications/clgt.png
+figure: /assets/images/publications/clgt.png
+figure_alt: "Local-global simulation architecture with ConsAttn and MeshConv branches"
 links:
   OpenReview: https://openreview.net/forum?id=IIkbYgIjIZ
 ---
